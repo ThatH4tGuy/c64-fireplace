@@ -2,7 +2,7 @@
 
 A cosy fire for the Commodore 64: five animated scenes with crackling sound, for PAL and NTSC machines.
 
-![Study](gifs/study.gif)
+![Study](gifs/inside-the-fireplace.gif)
 
 | Scene | | File |
 |---|---|---|
