@@ -1,0 +1,37 @@
+GIMP Palette
+Name: Fireplace (C64)
+Columns: 16
+#
+  0   0   0	black
+255 255 255	white
+129  51  56	red
+117 206 200	cyan
+142  60 151	purple
+ 86 172  77	green
+ 46  44 155	blue
+237 241 113	yellow
+142  80  41	orange
+ 85  56   0	brown
+196 108 113	pink
+ 74  74  74	dark-grey
+123 123 123	grey
+169 255 159	light-green
+112 109 235	light-blue
+178 178 178	light-grey
+255   0   0	candle 1 (animated)
+255  64   0	candle 2 (animated)
+255 128   0	candle 3 (animated)
+255   0 128	red light (animated)
+255 255   0	yellow light (animated)
+  0 255 255	blue light (animated)
+255   0 255	white light (animated)
+128   0 255	bright star (animated)
+128   0 128	faint star (animated)
+  0   0 255	water 1 (animated)
+  0  64 255	water 2 (animated)
+  0 128 255	water 3 (animated)
+238 246 255	moonlight 1 (animated)
+168 184 200	moonlight 2 (animated)
+240 255  96	eye (animated)
+  8  24   8	pupil (animated)
+168  90  48	firelight (animated)
