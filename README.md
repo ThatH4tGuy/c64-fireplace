@@ -196,3 +196,7 @@ Two things are not ours to give away, so CC0 does not cover them:
 
 - The picture of the sailing boat in the study is a homage to the one over the couch in *The Simpsons*. The rights to the original belong to its owners. It also appears in the gifs, screenshots and finished programs that show the study.
 - The programs on the disk images were packed with [Exomizer](https://bitbucket.org/magli143/exomizer) and contain its unpacker, which has a license of its own.
+
+## AI Disclaimer
+
+This repository contains code and art that were created with the help of AI tools.
